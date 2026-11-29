@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29T02:57:15Z",
+  "generated": "2026-11-29T23:09:15Z",
   "counts": {
     "easy": 14,
-    "medium": 58,
+    "medium": 59,
     "hard": 5,
-    "total": 77
+    "total": 78
   },
   "problems": [
     {
@@ -722,6 +722,22 @@
       "path": "0167-two-sum-ii-input-array-is-sorted",
       "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
       "solved": "2026-08-16"
+    },
+    {
+      "id": 198,
+      "slug": "house-robber",
+      "title": "House Robber",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0198-house-robber",
+      "url": "https://leetcode.com/problems/house-robber/",
+      "solved": "2026-11-29"
     },
     {
       "id": 199,

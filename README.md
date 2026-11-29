@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 76 total | 14 easy | 58 medium | 4 hard
+**Solved:** 77 total | 14 easy | 58 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ directories, and every solution runs its example cases in CI.
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py) | Medium | Array, Hash Table, Divide and Conquer, Tree, Binary Tree | Python | 2026-11-08 |
 | 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py) | Easy | Array, Dynamic Programming | Python | 2026-08-17 |
 | 125 | [Valid Palindrome](0125-valid-palindrome/0125-valid-palindrome.py) | Easy | Two Pointers, String | Python | 2026-08-26 |
+| 127 | [Word Ladder](0127-word-ladder/0127-word-ladder.py) | Hard | Hash Table, String, Breadth-First Search, Bidirectional Search | Python | 2026-11-28 |
 | 128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.py) | Medium | Array, Hash Table, Union-Find | Python | 2026-08-14 |
 | 130 | [Surrounded Regions](0130-surrounded-regions/0130-surrounded-regions.py) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix | Python | 2026-11-23 |
 | 131 | [Palindrome Partitioning](0131-palindrome-partitioning/0131-palindrome-partitioning.py) | Medium | String, Dynamic Programming, Backtracking | Python | 2026-11-17 |

@@ -1,0 +1,7 @@
+title: "Longest Palindromic Substring"
+difficulty: Medium
+topics:
+  - "Two Pointers"
+  - "String"
+  - "Dynamic Programming"
+  - "Manacher"

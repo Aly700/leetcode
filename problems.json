@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-01T03:23:13Z",
+  "generated": "2026-12-02T01:21:16Z",
   "counts": {
     "easy": 14,
-    "medium": 60,
+    "medium": 61,
     "hard": 5,
-    "total": 79
+    "total": 80
   },
   "problems": [
     {
@@ -73,6 +73,24 @@
       "path": "0004-median-of-two-sorted-arrays",
       "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
       "solved": "2026-11-11"
+    },
+    {
+      "id": 5,
+      "slug": "longest-palindromic-substring",
+      "title": "Longest Palindromic Substring",
+      "difficulty": "Medium",
+      "topics": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0005-longest-palindromic-substring",
+      "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "solved": "2026-12-01"
     },
     {
       "id": 11,

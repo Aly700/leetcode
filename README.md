@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 79 total | 14 easy | 60 medium | 5 hard
+**Solved:** 80 total | 14 easy | 61 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ directories, and every solution runs its example cases in CI.
 | 2 | [Add Two Numbers](0002-add-two-numbers/0002-add-two-numbers.py) | Medium | Linked List, Math, Recursion | Python | 2026-11-02 |
 | 3 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) | Medium | Hash Table, String, Sliding Window | Python | 2026-08-17 |
 | 4 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.py) | Hard | Array, Binary Search, Divide and Conquer | Python | 2026-11-11 |
+| 5 | [Longest Palindromic Substring](0005-longest-palindromic-substring/0005-longest-palindromic-substring.py) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Python | 2026-12-01 |
 | 11 | [Container With Most Water](0011-container-with-most-water/0011-container-with-most-water.py) | Medium | Array, Two Pointers, Greedy | Python | 2026-09-15 |
 | 15 | [3Sum](0015-3sum/0015-3sum.py) | Medium | Array, Two Pointers, Sorting | Python | 2026-08-16 |
 | 17 | [Letter Combinations of a Phone Number](0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.py) | Medium | Hash Table, String, Backtracking | Python | 2026-11-16 |

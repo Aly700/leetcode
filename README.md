@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 81 total | 14 easy | 62 medium | 5 hard
+**Solved:** 82 total | 14 easy | 63 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ directories, and every solution runs its example cases in CI.
 | 79 | [Word Search](0079-word-search/0079-word-search.py) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | Python | 2026-11-13 |
 | 84 | [Largest Rectangle in Histogram](0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.py) | Hard | Array, Stack, Monotonic Stack, Range Minimum/Maximum Query | Python | 2026-08-20 |
 | 90 | [Subsets II](0090-subsets-ii/0090-subsets-ii.py) | Medium | Array, Backtracking, Bit Manipulation | Python | 2026-11-14 |
+| 91 | [Decode Ways](0091-decode-ways/0091-decode-ways.py) | Medium | String, Dynamic Programming | Python | 2026-12-03 |
 | 98 | [Validate Binary Search Tree](0098-validate-binary-search-tree/0098-validate-binary-search-tree.py) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Python | 2026-11-07 |
 | 102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.py) | Medium | Tree, Breadth-First Search, Binary Tree | Python | 2026-11-06 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py) | Medium | Array, Hash Table, Divide and Conquer, Tree, Binary Tree | Python | 2026-11-08 |

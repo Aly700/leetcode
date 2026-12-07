@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-07T00:15:18Z",
+  "generated": "2026-12-07T22:30:17Z",
   "counts": {
     "easy": 14,
-    "medium": 66,
+    "medium": 67,
     "hard": 5,
-    "total": 85
+    "total": 86
   },
   "problems": [
     {
@@ -1058,6 +1058,24 @@
       "path": "0287-find-the-duplicate-number",
       "url": "https://leetcode.com/problems/find-the-duplicate-number/",
       "solved": "2026-11-04"
+    },
+    {
+      "id": 300,
+      "slug": "longest-increasing-subsequence",
+      "title": "Longest Increasing Subsequence",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Longest Increasing Subsequence"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0300-longest-increasing-subsequence",
+      "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "solved": "2026-12-07"
     },
     {
       "id": 322,

@@ -1,0 +1,10 @@
+title: "Word Break"
+difficulty: Medium
+topics:
+  - "Array"
+  - "Hash Table"
+  - "String"
+  - "Dynamic Programming"
+  - "Trie"
+  - "Memoization"
+  - "Brute-Force Search"

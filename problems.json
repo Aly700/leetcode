@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T23:38:08Z",
+  "generated": "2026-12-07T00:15:18Z",
   "counts": {
     "easy": 14,
-    "medium": 65,
+    "medium": 66,
     "hard": 5,
-    "total": 84
+    "total": 85
   },
   "problems": [
     {
@@ -654,6 +654,27 @@
       "path": "0138-copy-list-with-random-pointer",
       "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
       "solved": "2026-11-02"
+    },
+    {
+      "id": 139,
+      "slug": "word-break",
+      "title": "Word Break",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Dynamic Programming",
+        "Trie",
+        "Memoization",
+        "Brute-Force Search"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0139-word-break",
+      "url": "https://leetcode.com/problems/word-break/",
+      "solved": "2026-12-06"
     },
     {
       "id": 141,

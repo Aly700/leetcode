@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 84 total | 14 easy | 65 medium | 5 hard
+**Solved:** 85 total | 14 easy | 66 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ directories, and every solution runs its example cases in CI.
 | 131 | [Palindrome Partitioning](0131-palindrome-partitioning/0131-palindrome-partitioning.py) | Medium | String, Dynamic Programming, Backtracking | Python | 2026-11-17 |
 | 133 | [Clone Graph](0133-clone-graph/0133-clone-graph.py) | Medium | Hash Table, Depth-First Search, Breadth-First Search, Graph Theory | Python | 2026-11-22 |
 | 138 | [Copy List with Random Pointer](0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.py) | Medium | Hash Table, Linked List | Python | 2026-11-02 |
+| 139 | [Word Break](0139-word-break/0139-word-break.py) | Medium | Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search | Python | 2026-12-06 |
 | 141 | [Linked List Cycle](0141-linked-list-cycle/0141-linked-list-cycle.py) | Easy | Hash Table, Linked List, Two Pointers | Python | 2026-10-31 |
 | 143 | [Reorder List](0143-reorder-list/0143-reorder-list.py) | Medium | Linked List, Two Pointers, Stack, Recursion | Python | 2026-10-31 |
 | 146 | [LRU Cache](0146-lru-cache/0146-lru-cache.py) | Medium | Hash Table, Linked List, Design, Doubly-Linked List | Python | 2026-11-05 |

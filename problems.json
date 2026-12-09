@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-07T22:30:17Z",
+  "generated": "2026-12-09T02:29:18Z",
   "counts": {
     "easy": 14,
-    "medium": 67,
+    "medium": 68,
     "hard": 5,
-    "total": 86
+    "total": 87
   },
   "problems": [
     {
@@ -1117,6 +1117,24 @@
       "path": "0347-top-k-frequent-elements",
       "url": "https://leetcode.com/problems/top-k-frequent-elements/",
       "solved": "2026-08-13"
+    },
+    {
+      "id": 416,
+      "slug": "partition-equal-subset-sum",
+      "title": "Partition Equal Subset Sum",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Knapsack Problem",
+        "0-1 Knapsack"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0416-partition-equal-subset-sum",
+      "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+      "solved": "2026-12-08"
     },
     {
       "id": 417,

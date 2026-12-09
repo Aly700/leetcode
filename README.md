@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 86 total | 14 easy | 67 medium | 5 hard
+**Solved:** 87 total | 14 easy | 68 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -73,6 +73,7 @@ directories, and every solution runs its example cases in CI.
 | 300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Python | 2026-12-07 |
 | 322 | [Coin Change](0322-coin-change/0322-coin-change.py) | Medium | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack | Python | 2026-12-04 |
 | 347 | [Top K Frequent Elements](0347-top-k-frequent-elements/0347-top-k-frequent-elements.py) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect | Python | 2026-08-13 |
+| 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.py) | Medium | Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack | Python | 2026-12-08 |
 | 417 | [Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.py) | Medium | Array, Depth-First Search, Breadth-First Search, Matrix | Python | 2026-11-24 |
 | 424 | [Longest Repeating Character Replacement](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py) | Medium | Hash Table, String, Sliding Window | Python | 2026-08-25 |
 | 496 | [Next Greater Element I](0496-next-greater-element-i/0496-next-greater-element-i.py) | Easy | Array, Hash Table, Stack, Monotonic Stack | Python | 2026-09-01 |

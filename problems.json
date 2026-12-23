@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T02:35:26Z",
+  "generated": "2026-12-23T22:03:17Z",
   "counts": {
     "easy": 14,
-    "medium": 69,
+    "medium": 70,
     "hard": 5,
-    "total": 88
+    "total": 89
   },
   "problems": [
     {
@@ -359,6 +359,23 @@
       "path": "0062-unique-paths",
       "url": "https://leetcode.com/problems/unique-paths/",
       "solved": "2026-12-22"
+    },
+    {
+      "id": 64,
+      "slug": "minimum-path-sum",
+      "title": "Minimum Path Sum",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0064-minimum-path-sum",
+      "url": "https://leetcode.com/problems/minimum-path-sum/",
+      "solved": "2026-12-23"
     },
     {
       "id": 73,

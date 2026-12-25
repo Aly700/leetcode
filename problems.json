@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T22:03:17Z",
+  "generated": "2026-12-25T04:06:23Z",
   "counts": {
     "easy": 14,
-    "medium": 70,
+    "medium": 71,
     "hard": 5,
-    "total": 89
+    "total": 90
   },
   "problems": [
     {
@@ -1505,6 +1505,23 @@
       "path": "0994-rotting-oranges",
       "url": "https://leetcode.com/problems/rotting-oranges/",
       "solved": "2026-09-03"
+    },
+    {
+      "id": 1143,
+      "slug": "longest-common-subsequence",
+      "title": "Longest Common Subsequence",
+      "difficulty": "Medium",
+      "topics": [
+        "String",
+        "Dynamic Programming",
+        "Longest Common Subsequence"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "1143-longest-common-subsequence",
+      "url": "https://leetcode.com/problems/longest-common-subsequence/",
+      "solved": "2026-12-24"
     },
     {
       "id": 1448,

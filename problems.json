@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T04:06:23Z",
+  "generated": "2026-12-26T04:14:24Z",
   "counts": {
     "easy": 14,
-    "medium": 71,
+    "medium": 72,
     "hard": 5,
-    "total": 90
+    "total": 91
   },
   "problems": [
     {
@@ -1110,6 +1110,22 @@
       "path": "0300-longest-increasing-subsequence",
       "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
       "solved": "2026-12-07"
+    },
+    {
+      "id": 309,
+      "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0309-best-time-to-buy-and-sell-stock-with-cooldown",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+      "solved": "2026-12-25"
     },
     {
       "id": 322,

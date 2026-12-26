@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 90 total | 14 easy | 71 medium | 5 hard
+**Solved:** 91 total | 14 easy | 72 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -73,6 +73,7 @@ directories, and every solution runs its example cases in CI.
 | 238 | [Product of Array Except Self](0238-product-of-array-except-self/0238-product-of-array-except-self.py) | Medium | Array, Prefix Sum | Python | 2026-08-13 |
 | 287 | [Find the Duplicate Number](0287-find-the-duplicate-number/0287-find-the-duplicate-number.py) | Medium | Array, Two Pointers, Binary Search, Bit Manipulation | Python | 2026-11-04 |
 | 300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Python | 2026-12-07 |
+| 309 | [Best Time to Buy and Sell Stock with Cooldown](0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.py) | Medium | Array, Dynamic Programming | Python | 2026-12-25 |
 | 322 | [Coin Change](0322-coin-change/0322-coin-change.py) | Medium | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack | Python | 2026-12-04 |
 | 347 | [Top K Frequent Elements](0347-top-k-frequent-elements/0347-top-k-frequent-elements.py) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect | Python | 2026-08-13 |
 | 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.py) | Medium | Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack | Python | 2026-12-08 |

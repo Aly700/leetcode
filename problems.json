@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T00:32:20Z",
+  "generated": "2026-12-28T00:51:36Z",
   "counts": {
     "easy": 14,
-    "medium": 73,
+    "medium": 74,
     "hard": 5,
-    "total": 92
+    "total": 93
   },
   "problems": [
     {
@@ -1220,6 +1220,25 @@
       "path": "0424-longest-repeating-character-replacement",
       "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
       "solved": "2026-08-25"
+    },
+    {
+      "id": 494,
+      "slug": "target-sum",
+      "title": "Target Sum",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Backtracking",
+        "Knapsack Problem",
+        "0-1 Knapsack"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "path": "0494-target-sum",
+      "url": "https://leetcode.com/problems/target-sum/",
+      "solved": "2026-12-27"
     },
     {
       "id": 496,

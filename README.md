@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 92 total | 14 easy | 73 medium | 5 hard
+**Solved:** 93 total | 14 easy | 74 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -79,6 +79,7 @@ directories, and every solution runs its example cases in CI.
 | 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.py) | Medium | Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack | Python | 2026-12-08 |
 | 417 | [Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.py) | Medium | Array, Depth-First Search, Breadth-First Search, Matrix | Python | 2026-11-24 |
 | 424 | [Longest Repeating Character Replacement](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py) | Medium | Hash Table, String, Sliding Window | Python | 2026-08-25 |
+| 494 | [Target Sum](0494-target-sum/0494-target-sum.py) | Medium | Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack | Python | 2026-12-27 |
 | 496 | [Next Greater Element I](0496-next-greater-element-i/0496-next-greater-element-i.py) | Easy | Array, Hash Table, Stack, Monotonic Stack | Python | 2026-09-01 |
 | 518 | [Coin Change II](0518-coin-change-ii/0518-coin-change-ii.py) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack | Python | 2026-12-26 |
 | 543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.py) | Easy | Tree, Depth-First Search, Binary Tree | Python | 2026-11-05 |

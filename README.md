@@ -5,7 +5,7 @@ problem directories. The index and `problems.json` are generated from those
 directories, and every solution runs its example cases in CI.
 
 <!-- INDEX:BEGIN -->
-**Solved:** 93 total | 14 easy | 74 medium | 5 hard
+**Solved:** 94 total | 14 easy | 75 medium | 5 hard
 
 | # | Title | Difficulty | Topics | Language | Solved |
 | ---: | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@ directories, and every solution runs its example cases in CI.
 | 54 | [Spiral Matrix](0054-spiral-matrix/0054-spiral-matrix.py) | Medium | Array, Matrix, Simulation | Python | 2026-09-15 |
 | 62 | [Unique Paths](0062-unique-paths/0062-unique-paths.py) | Medium | Math, Dynamic Programming, Combinatorics | Python | 2026-12-22 |
 | 64 | [Minimum Path Sum](0064-minimum-path-sum/0064-minimum-path-sum.py) | Medium | Array, Dynamic Programming, Matrix | Python | 2026-12-23 |
+| 72 | [Edit Distance](0072-edit-distance/0072-edit-distance.py) | Medium | String, Dynamic Programming | Python | 2026-12-28 |
 | 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes/0073-set-matrix-zeroes.py) | Medium | Array, Hash Table, Matrix | Python | 2026-09-01 |
 | 74 | [Search a 2D Matrix](0074-search-a-2d-matrix/0074-search-a-2d-matrix.py) | Medium | Array, Binary Search, Matrix | Python | 2026-08-25 |
 | 78 | [Subsets](0078-subsets/0078-subsets.py) | Medium | Array, Backtracking, Bit Manipulation | Python | 2026-11-11 |
